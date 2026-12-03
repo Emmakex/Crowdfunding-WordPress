@@ -12,6 +12,8 @@
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       crowdfunding-wordpress
  * Domain Path:       /languages
+ *
+ * Copyright (C) 2026 Eduardo Yauri.
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
