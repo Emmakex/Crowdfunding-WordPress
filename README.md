@@ -106,4 +106,6 @@ The plugin may include bounded reconciliation/backfill logic for **its own previ
 
 ## License
 
-GPL-2.0-or-later.
+Copyright (C) 2026 Eduardo Yauri.
+
+Licensed under [GPL-2.0-or-later](LICENSE): GNU General Public License version 2, or (at your option) any later version.

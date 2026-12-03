@@ -11,6 +11,8 @@ Create and manage crowdfunding campaigns directly in WordPress. Built by Kairose
 
 == Description ==
 
+Copyright (C) 2026 Eduardo Yauri. Licensed under GPL-2.0-or-later.
+
 Crowdfunding WordPress provides a generic crowdfunding system for WordPress with campaigns, promoters, moderation, contributions, refund-safe accounting, rewards, fulfillment, statistics and WooCommerce-backed checkout.
 
 The plugin keeps crowdfunding Core authority separate from WordPress editorial state, WooCommerce commerce state and notification transport. It is designed as a reusable commercial product rather than a client-specific implementation.
