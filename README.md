@@ -1,5 +1,14 @@
 # Crowdfunding WordPress
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** WordPress crowdfunding campaigns, contributions and rewards, using WooCommerce for checkout.
+>
+> **ES:** Campañas de crowdfunding, aportaciones y recompensas en WordPress, con WooCommerce para el pago.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 Open-source crowdfunding plugin for WordPress, built by Kairoseth.
 
 ## Product direction
